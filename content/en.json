@@ -1,0 +1,166 @@
+{
+  "lang": "en",
+  "telefoneTexto": "+55 47 99196-4551",
+  "meta": {
+    "title": "Bouganville Guest House BC: suites in Balneário Camboriú",
+    "description": "Suites with air conditioning and private bathroom in central Balneário Camboriú, less than 1 km from Praia Central. Check dates."
+  },
+  "ui": {
+    "pular": "Skip to content",
+    "menu": "Menu",
+    "abrirMenu": "Open menu",
+    "fechar": "Close",
+    "navegacao": "Main",
+    "idiomas": "Languages",
+    "novaAba": "(opens in a new tab)",
+    "inicio": "Bouganville Guest House BC, home",
+    "previa": "Unofficial preview",
+    "ilustrativo": "Illustrative drawing"
+  },
+  "nav": [["suites", "Suites"], ["casa", "The house"], ["reservar", "How to book"], ["chegar", "Getting here"]],
+  "cta": "Check dates",
+  "hero": {
+    "titulo": ["Your suite,", "less than 1 km", "from Praia Central"],
+    "abertura": "Suites with air conditioning and private bathroom in central Balneário Camboriú. Book by talking directly to the house.",
+    "link": "Compare the suites",
+    "nota": "9.9",
+    "notaTexto": "on Booking.com, from 371 reviews"
+  },
+  "suites": {
+    "titulo": "How many of you?",
+    "lista": {
+      "suite": { "nome": "Suite", "texto": "One double bed and one bunk bed. Sleeps up to 4.", "alt": "Illustrative drawing of a room seen through the window, with a double bed and a bunk bed." },
+      "standard": { "nome": "Standard Suite", "texto": "One large double bed.", "alt": "Illustrative drawing of a room seen through the window, with a large double bed." }
+    },
+    "botao": "Ask about this one",
+    "legenda": "Illustrative drawings. The actual layout may differ.",
+    "comum": "Both have air conditioning, a private bathroom, TV, a wardrobe, bed linen and towels.",
+    "nota": "The house has no cots or extra beds. Count everyone when you choose."
+  },
+  "casa": {
+    "titulo": "Arrive, rest, head to the beach",
+    "texto": "Shared lounge, free Wi-Fi and private parking on site. Ask about the parking terms.",
+    "regras": "Non-smoking rooms. Pets are not allowed.",
+    "alt": "Illustrative drawing of a lounge with a sofa, a lamp, a low table and a vase holding a branch of bougainvillea.",
+    "dia": [["4 pm", "Check-in starts"], ["10 pm", "Quiet hours start"], ["8 am", "Quiet hours end"], ["12 pm", "Check-out by noon"]]
+  },
+  "avaliacoes": {
+    "titulo": "9.9 for cleanliness, comfort and staff",
+    "apoio": "Booking.com scores, from 371 reviews. Checked on 26 Dec 2026.",
+    "traducao": "Our translation",
+    "falas": [
+      { "texto": "Tudo simplesmente perfeito. Conforto, segurança. Ótimo para famílias.", "quem": "Guest, December 2026, on Booking.com", "traduzido": "Everything simply perfect. Comfort, safety. Great for families." },
+      { "texto": "Quarto amplo, banheiro amplo, tudo novinho, bem cuidado. Roupa de cama e toalhas de boa qualidade.", "quem": "Guest, December 2026, on Booking.com", "traduzido": "Spacious room, spacious bathroom, everything brand new and well kept. Good quality bed linen and towels." },
+      { "texto": "Maravilhoso. Confortável, limpo, seguro , cozinha compartilhada com todos os utensílios necessários. Passamos dois dias agradáveis.", "quem": "Guest, November 2026, on Booking.com", "traduzido": "Wonderful. Comfortable, clean, safe, shared kitchen with all the utensils you need. We spent two pleasant days." }
+    ]
+  },
+  "reservar": {
+    "titulo": "From first message to front door",
+    "passos": [
+      ["You send the dates", "Pick the suite and say how many people are coming."],
+      ["You talk to the house", "Ask about rooms, price and terms."],
+      ["All agreed", "Confirm your booking and arrival before you pack."]
+    ]
+  },
+  "datas": {
+    "titulo": "Check dates",
+    "texto": "This is an enquiry, with no commitment. Your booking is only valid once the house confirms it.",
+    "suite": "Suite",
+    "opcoes": { "suite": ["Suite", "double and bunk bed"], "standard": ["Standard Suite", "large double"] },
+    "chegada": "Arrival",
+    "saida": "Departure",
+    "adultos": "Adults",
+    "criancas": "Children",
+    "idade": "Age of child {n}",
+    "idadeEscolha": "Choose",
+    "menosDeUm": "under 1 year",
+    "ano": "{n} year",
+    "anos": "{n} years",
+    "lotacao": { "suite": "The Suite sleeps up to 4. Send your enquiry and ask the house how to split the group.", "standard": "The Standard Suite has one large double bed. Ask the house whether everyone fits." },
+    "carro": "We are coming by car",
+    "nota": "Note (optional)",
+    "botao": "Open enquiry in WhatsApp",
+    "ajuda": "It opens straight in the chat, with the text ready. You read it and send it.",
+    "ligar": "Prefer to call?",
+    "aberto": "Enquiry opened in WhatsApp. If nothing opened,",
+    "abertoLink": "tap here.",
+    "erros": {
+      "chegada": "The arrival date is missing.",
+      "passada": "Arrival must be today or later.",
+      "saida": "The departure date is missing.",
+      "ordem": "Departure comes after arrival.",
+      "idades": "A child's age is missing."
+    }
+  },
+  "mensagem": {
+    "inicio": "Hi! I saw the Bouganville website and would like to check dates.",
+    "suite": "Suite",
+    "chegada": "Arrival",
+    "saida": "Departure",
+    "adultos": "Adults",
+    "criancas": "Children",
+    "carro": "By car",
+    "sim": "yes",
+    "nota": "Note",
+    "fim": "Do you have a room? What is the price and how do we book?",
+    "e": "and",
+    "menosDeUm": "under 1 year old",
+    "ano": "year old",
+    "anos": "years old",
+    "meses": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+  },
+  "chegar": {
+    "titulo": "Rua 2850, number 762",
+    "texto": "Centro, Balneário Camboriú, SC. CEP 88330-365. The house is less than 1 km from Praia Central.",
+    "rota": "Open directions",
+    "mapa": "See the map here",
+    "aviso": "The Google map only loads after you tap.",
+    "mapaTitulo": "Google map showing Bouganville Guest House BC",
+    "alt": "Illustrative drawing of a house with wine-coloured walls and white windows, with a bougainvillea in bloom over the door."
+  },
+  "perguntas": {
+    "titulo": "Questions while you pack",
+    "lista": [
+      ["Is there room for a family of four?", "In the Suite, yes: one double bed and one bunk bed."],
+      ["Is there somewhere to park?", "There is private parking on site. Tick the car box in your enquiry and ask about the terms."],
+      ["Can I bring my dog?", "No. The house does not accept pets."],
+      ["Do I need to bring bed linen?", "No. Bed linen and towels are already in the suite."],
+      ["What time can I check in?", "From 4 pm. Check-out is by 12 pm (noon)."]
+    ]
+  },
+  "rodape": {
+    "frase": "Um encanto a cada canto",
+    "endereco": ["Rua 2850, 762", "Centro, Balneário Camboriú, SC", "CEP 88330-365, Brazil"],
+    "privacidade": "Privacy",
+    "demonstracao": "Demonstration page, not yet published by Bouganville."
+  },
+  "privacidade": {
+    "rota": "privacy/",
+    "title": "Privacy | Bouganville Guest House BC",
+    "description": "What this website does with your date enquiry and with the map.",
+    "titulo": "Privacy, with no small print",
+    "abertura": "This website sets no cookies and does not track visitors.",
+    "blocos": [
+      ["Date enquiry", "Suite, dates, people, ages and note are only used to write the message. It opens in WhatsApp and is only sent if you send it. The website stores nothing. On WhatsApp, its own rules apply."],
+      ["Map and Instagram", "The Google map appears after you tap See the map here. The Instagram link opens the Instagram website. Each has its own rules."],
+      ["Talk to the house", "To have a message deleted or to ask a question, call +55 47 99196-4551."]
+    ],
+    "voltar": "Back to the home page"
+  },
+  "telefone": {
+    "meta": { "description": "Suites with air conditioning and private bathroom in central Balneário Camboriú, less than 1 km from Praia Central. Call the house." },
+    "cta": "Call the house",
+    "suites": { "botao": "Call the house" },
+    "reservar": { "passos": [["You call the house", "Give your dates and how many people are coming."], ["You talk to the house", "Ask about rooms, price and terms."], ["All agreed", "Confirm your booking and arrival before you pack."]] },
+    "datas": { "texto": "Call to check rooms, price and terms." },
+    "perguntas": { "lista": [["Is there room for a family of four?", "In the Suite, yes: one double bed and one bunk bed."], ["Is there somewhere to park?", "There is private parking on site. Say on the call that you are driving and ask about the terms."], ["Can I bring my dog?", "No. The house does not accept pets."], ["Do I need to bring bed linen?", "No. Bed linen and towels are already in the suite."], ["What time can I check in?", "From 4 pm. Check-out is by 12 pm (noon)."]] },
+    "privacidade": {
+      "description": "What this website does when you call the house or open the map.",
+      "blocos": [
+        ["Phone call", "The button opens your phone with the house number. The website does not record the call and stores nothing."],
+        ["Map and Instagram", "The Google map appears after you tap See the map here. The Instagram link opens the Instagram website. Each has its own rules."],
+        ["Talk to the house", "To ask a question, call +55 47 99196-4551."]
+      ]
+    }
+  }
+}

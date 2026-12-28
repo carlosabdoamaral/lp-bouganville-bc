@@ -1,0 +1,166 @@
+{
+  "lang": "pt-BR",
+  "telefoneTexto": "(47) 99196-4551",
+  "meta": {
+    "title": "Bouganville Guest House BC: suítes em Balneário Camboriú",
+    "description": "Suítes com ar-condicionado e banheiro privativo no Centro de Balneário Camboriú, a menos de 1 km da Praia Central. Consultem datas."
+  },
+  "ui": {
+    "pular": "Pular para o conteúdo",
+    "menu": "Menu",
+    "abrirMenu": "Abrir menu",
+    "fechar": "Fechar",
+    "navegacao": "Principal",
+    "idiomas": "Idiomas",
+    "novaAba": "(abre em outra aba)",
+    "inicio": "Bouganville Guest House BC, início",
+    "previa": "Prévia não oficial",
+    "ilustrativo": "Desenho ilustrativo"
+  },
+  "nav": [["suites", "Suítes"], ["casa", "A casa"], ["reservar", "Como reservar"], ["chegar", "Como chegar"]],
+  "cta": "Consultar datas",
+  "hero": {
+    "titulo": ["Sua suíte a", "menos de 1 km", "da Praia Central"],
+    "abertura": "Suítes com ar-condicionado e banheiro privativo no Centro de Balneário Camboriú. Reserva combinada direto com a casa.",
+    "link": "Comparar as suítes",
+    "nota": "9,9",
+    "notaTexto": "no Booking.com, em 371 avaliações"
+  },
+  "suites": {
+    "titulo": "Quantos vocês são?",
+    "lista": {
+      "suite": { "nome": "Suíte", "texto": "Uma cama de casal e um beliche. Recebe até 4 pessoas.", "alt": "Desenho ilustrativo de um quarto visto pela janela, com uma cama de casal e um beliche." },
+      "standard": { "nome": "Suíte Standard", "texto": "Uma cama de casal grande.", "alt": "Desenho ilustrativo de um quarto visto pela janela, com uma cama de casal grande." }
+    },
+    "botao": "Consultar esta",
+    "legenda": "Desenhos ilustrativos. A disposição real pode ser outra.",
+    "comum": "As duas têm ar-condicionado, banheiro privativo, TV, guarda-roupa, roupa de cama e toalhas.",
+    "nota": "A casa não tem berço nem cama extra. Contem todo mundo na hora de escolher."
+  },
+  "casa": {
+    "titulo": "Chegar, descansar, sair para a praia",
+    "texto": "Sala compartilhada, Wi-Fi grátis e estacionamento privativo no local. Consultem as condições da vaga.",
+    "regras": "Quartos para não fumantes. Animais não são aceitos.",
+    "alt": "Desenho ilustrativo de uma sala com sofá, luminária, mesa baixa e um vaso com um ramo de buganvília.",
+    "dia": [["16h", "A entrada começa"], ["22h", "Começa o silêncio"], ["8h", "Termina o silêncio"], ["12h", "Limite da saída"]]
+  },
+  "avaliacoes": {
+    "titulo": "9,9 em limpeza, conforto e atendimento",
+    "apoio": "Notas do Booking.com, em 371 avaliações. Consulta em 26/12/2026.",
+    "traducao": "",
+    "falas": [
+      { "texto": "Tudo simplesmente perfeito. Conforto, segurança. Ótimo para famílias.", "quem": "Hóspede, dezembro de 2026, no Booking.com" },
+      { "texto": "Quarto amplo, banheiro amplo, tudo novinho, bem cuidado. Roupa de cama e toalhas de boa qualidade.", "quem": "Hóspede, dezembro de 2026, no Booking.com" },
+      { "texto": "Maravilhoso. Confortável, limpo, seguro , cozinha compartilhada com todos os utensílios necessários. Passamos dois dias agradáveis.", "quem": "Hóspede, novembro de 2026, no Booking.com" }
+    ]
+  },
+  "reservar": {
+    "titulo": "Da consulta à chave",
+    "passos": [
+      ["Vocês mandam as datas", "Escolham a suíte e digam quantas pessoas vêm."],
+      ["A conversa é com a casa", "Perguntem por vaga, valor e condições."],
+      ["Tudo combinado", "Confirmem a reserva e a chegada antes de fazer a mala."]
+    ]
+  },
+  "datas": {
+    "titulo": "Consultar datas",
+    "texto": "É uma consulta, sem compromisso. A reserva só vale depois da confirmação da casa.",
+    "suite": "Suíte",
+    "opcoes": { "suite": ["Suíte", "casal e beliche"], "standard": ["Suíte Standard", "casal grande"] },
+    "chegada": "Chegada",
+    "saida": "Saída",
+    "adultos": "Adultos",
+    "criancas": "Crianças",
+    "idade": "Idade da criança {n}",
+    "idadeEscolha": "Escolham",
+    "menosDeUm": "menos de 1 ano",
+    "ano": "{n} ano",
+    "anos": "{n} anos",
+    "lotacao": { "suite": "A Suíte recebe até 4 pessoas. Mandem a consulta e perguntem à casa como dividir.", "standard": "A Suíte Standard tem uma cama de casal grande. Perguntem à casa se cabe todo mundo." },
+    "carro": "Vamos de carro",
+    "nota": "Recado (opcional)",
+    "botao": "Abrir consulta no WhatsApp",
+    "ajuda": "Abre direto na conversa, com o texto pronto. Vocês leem e enviam.",
+    "ligar": "Se preferirem, liguem:",
+    "aberto": "Pedido aberto no WhatsApp. Se nada abriu,",
+    "abertoLink": "toque aqui.",
+    "erros": {
+      "chegada": "Falta a data de chegada.",
+      "passada": "A chegada precisa ser de hoje em diante.",
+      "saida": "Falta a data de saída.",
+      "ordem": "A saída vem depois da chegada.",
+      "idades": "Falta a idade de uma criança."
+    }
+  },
+  "mensagem": {
+    "inicio": "Oi! Vi o site da Bouganville e quero consultar datas.",
+    "suite": "Suíte",
+    "chegada": "Chegada",
+    "saida": "Saída",
+    "adultos": "Adultos",
+    "criancas": "Crianças",
+    "carro": "De carro",
+    "sim": "sim",
+    "nota": "Recado",
+    "fim": "Tem vaga? Qual é o valor e como fazemos para reservar?",
+    "e": "e",
+    "menosDeUm": "menos de 1 ano",
+    "ano": "ano",
+    "anos": "anos",
+    "meses": null
+  },
+  "chegar": {
+    "titulo": "Rua 2850, número 762",
+    "texto": "Centro, Balneário Camboriú, SC. CEP 88330-365. A casa fica a menos de 1 km da Praia Central.",
+    "rota": "Abrir a rota",
+    "mapa": "Ver o mapa aqui",
+    "aviso": "O mapa do Google só carrega depois do toque.",
+    "mapaTitulo": "Mapa do Google com a localização da Bouganville Guest House BC",
+    "alt": "Desenho ilustrativo de uma casa de paredes em tom de vinho e janelas brancas, com uma buganvília florida sobre a porta."
+  },
+  "perguntas": {
+    "titulo": "Dúvidas de quem está fazendo a mala",
+    "lista": [
+      ["Cabe uma família de quatro?", "Na Suíte, sim: uma cama de casal e um beliche."],
+      ["Tem lugar para o carro?", "Há estacionamento privativo no local. Marquem na consulta que vêm de carro e perguntem as condições."],
+      ["Posso levar meu cachorro?", "Não. A casa não aceita animais."],
+      ["Precisa levar roupa de cama?", "Não. Roupa de cama e toalhas já estão na suíte."],
+      ["A que horas posso entrar?", "A partir das 16h. A saída é até as 12h."]
+    ]
+  },
+  "rodape": {
+    "frase": "Um encanto a cada canto",
+    "endereco": ["Rua 2850, 762", "Centro, Balneário Camboriú, SC", "CEP 88330-365"],
+    "privacidade": "Privacidade",
+    "demonstracao": "Página de demonstração, ainda não publicada pela Bouganville."
+  },
+  "privacidade": {
+    "rota": "privacidade/",
+    "title": "Privacidade | Bouganville Guest House BC",
+    "description": "O que este site faz com os dados da consulta de datas e do mapa.",
+    "titulo": "Privacidade, sem letra miúda",
+    "abertura": "Este site não instala cookies e não acompanha visitantes.",
+    "blocos": [
+      ["Consulta de datas", "Suíte, datas, pessoas, idades e recado são usados só para montar a mensagem. Ela abre no WhatsApp e só segue se vocês enviarem. O site não guarda nada. No WhatsApp, valem as regras dele."],
+      ["Mapa e Instagram", "O mapa do Google aparece depois do toque em Ver o mapa aqui. O link do Instagram abre o site do Instagram. Cada um tem as próprias regras."],
+      ["Fale com a casa", "Para apagar uma mensagem ou tirar dúvidas, liguem para (47) 99196-4551."]
+    ],
+    "voltar": "Voltar à página inicial"
+  },
+  "telefone": {
+    "meta": { "description": "Suítes com ar-condicionado e banheiro privativo no Centro de Balneário Camboriú, a menos de 1 km da Praia Central. Liguem para a casa." },
+    "cta": "Ligar para a casa",
+    "suites": { "botao": "Ligar para a casa" },
+    "reservar": { "passos": [["Vocês ligam para a casa", "Digam as datas e quantas pessoas vêm."], ["A conversa é com a casa", "Perguntem por vaga, valor e condições."], ["Tudo combinado", "Confirmem a reserva e a chegada antes de fazer a mala."]] },
+    "datas": { "texto": "Liguem e consultem vaga, valor e condições." },
+    "perguntas": { "lista": [["Cabe uma família de quatro?", "Na Suíte, sim: uma cama de casal e um beliche."], ["Tem lugar para o carro?", "Há estacionamento privativo no local. Digam na ligação que vêm de carro e perguntem as condições."], ["Posso levar meu cachorro?", "Não. A casa não aceita animais."], ["Precisa levar roupa de cama?", "Não. Roupa de cama e toalhas já estão na suíte."], ["A que horas posso entrar?", "A partir das 16h. A saída é até as 12h."]] },
+    "privacidade": {
+      "description": "O que este site faz quando vocês ligam para a casa ou abrem o mapa.",
+      "blocos": [
+        ["Ligação", "O botão abre o telefone do aparelho com o número da casa. O site não registra a ligação e não guarda nada."],
+        ["Mapa e Instagram", "O mapa do Google aparece depois do toque em Ver o mapa aqui. O link do Instagram abre o site do Instagram. Cada um tem as próprias regras."],
+        ["Fale com a casa", "Para tirar dúvidas, liguem para (47) 99196-4551."]
+      ]
+    }
+  }
+}

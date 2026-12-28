@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Yeseva One';
+  src: url('../fontes/yeseva.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Mulish';
+  src: url('../fontes/mulish.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-display: swap;
+}
+/* Reservas com largura parecida: a troca de fonte não empurra a página */
+@font-face {
+  font-family: 'Yeseva reserva';
+  src: local('Georgia'), local('Noto Serif');
+  size-adjust: 104%;
+}
+@font-face {
+  font-family: 'Mulish reserva';
+  src: local('Avenir Next'), local('Arial'), local('Roboto');
+  size-adjust: 101%;
+}
+:root {
+  --parede: #5e2c3d;
+  --vinho: #4b2230;
+  --noite: #2b131c;
+  --lilas: #f7edf1;
+  --branco: #fff;
+  --bractea: #c8276f;
+  --petala: #fbe9f0;
+  --luz: #f3ce8e;
+  --folha: #4f6b2f;
+  --calcada: #cdb9bf;
+  --malva: #7a5865;
+
+  --f-titulo: 'Yeseva One', 'Yeseva reserva', Georgia, serif;
+  --f-texto: 'Mulish', 'Mulish reserva', system-ui, sans-serif;
+
+  --margem: clamp(20px, 5vw, 72px);
+  --largura: 1320px;
+  --lado: max(var(--margem), calc((100vw - var(--largura)) / 2));
+  --secao: clamp(80px, 10vw, 144px);
+
+  --curva: cubic-bezier(0.16, 1, 0.3, 1);
+  --curva-desenho: cubic-bezier(0.65, 0, 0.35, 1);
+  --rapido: 200ms;
+  --medio: 700ms;
+}

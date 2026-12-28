@@ -1,0 +1,24 @@
+{
+  "modo": "demonstracao",
+  "siteUrl": "https://carlosabdoamaral.github.io/lp-bouganville-bc/",
+  "nome": "Bouganville Guest House BC",
+  "endereco": "Rua 2850, 762",
+  "bairro": "Centro",
+  "cidade": "Balneário Camboriú",
+  "estado": "SC",
+  "cep": "88330-365",
+  "telefone": "+5547991964551",
+  "canalReserva": { "tipo": "whatsapp", "numero": "5547991964551", "confirmado": true },
+  "instagram": "https://www.instagram.com/bouganvillebc/",
+  "lat": -27.0003259,
+  "lng": -48.6338345,
+  "chegadaDe": "16:00",
+  "saidaAte": "12:00",
+  "rota": "https://www.google.com/maps/dir/?api=1&destination=Bouganville%20Guest%20House%20BC%2C%20Rua%202850%2C%20762%2C%20Balne%C3%A1rio%20Cambori%C3%BA",
+  "mapa": "https://www.google.com/maps?q=-27.0003259,-48.6338345&z=16&output=embed",
+  "suites": [
+    { "id": "suite", "camas": [["casal", 1], ["beliche", 1]], "maximo": 4, "avisoAcimaDe": 4, "desenho": "suite", "foto": "" },
+    { "id": "standard", "camas": [["casalGrande", 1]], "avisoAcimaDe": 2, "desenho": "standard", "foto": "" }
+  ],
+  "fotoSala": ""
+}

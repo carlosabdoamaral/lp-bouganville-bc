@@ -1,0 +1,166 @@
+{
+  "lang": "es",
+  "telefoneTexto": "+55 47 99196-4551",
+  "meta": {
+    "title": "Bouganville Guest House BC: suites en Balneário Camboriú",
+    "description": "Suites con aire acondicionado y baño privado en el centro de Balneário Camboriú, a menos de 1 km de Praia Central. Consulten fechas."
+  },
+  "ui": {
+    "pular": "Ir al contenido",
+    "menu": "Menú",
+    "abrirMenu": "Abrir el menú",
+    "fechar": "Cerrar",
+    "navegacao": "Principal",
+    "idiomas": "Idiomas",
+    "novaAba": "(se abre en otra pestaña)",
+    "inicio": "Bouganville Guest House BC, inicio",
+    "previa": "Versión previa no oficial",
+    "ilustrativo": "Dibujo ilustrativo"
+  },
+  "nav": [["suites", "Suites"], ["casa", "La casa"], ["reservar", "Cómo reservar"], ["chegar", "Cómo llegar"]],
+  "cta": "Consultar fechas",
+  "hero": {
+    "titulo": ["Su suite a", "menos de 1 km", "de Praia Central"],
+    "abertura": "Suites con aire acondicionado y baño privado en el centro de Balneário Camboriú. La reserva se arregla directo con la casa.",
+    "link": "Comparar las suites",
+    "nota": "9,9",
+    "notaTexto": "en Booking.com, con 371 opiniones"
+  },
+  "suites": {
+    "titulo": "¿Cuántos son?",
+    "lista": {
+      "suite": { "nome": "Suite", "texto": "Una cama matrimonial y una cucheta. Hasta 4 personas.", "alt": "Dibujo ilustrativo de una habitación vista por la ventana, con una cama matrimonial y una cucheta." },
+      "standard": { "nome": "Suite Standard", "texto": "Una cama matrimonial grande.", "alt": "Dibujo ilustrativo de una habitación vista por la ventana, con una cama matrimonial grande." }
+    },
+    "botao": "Consultar esta",
+    "legenda": "Dibujos ilustrativos. La disposición real puede ser otra.",
+    "comum": "Las dos tienen aire acondicionado, baño privado, TV, ropero, ropa de cama y toallas.",
+    "nota": "La casa no tiene cuna ni cama extra. Cuenten a todos al momento de elegir."
+  },
+  "casa": {
+    "titulo": "Llegar, descansar, salir a la playa",
+    "texto": "Sala compartida, Wi-Fi gratis y estacionamiento privado en el lugar. Consulten las condiciones del estacionamiento.",
+    "regras": "Habitaciones para no fumadores. No se aceptan animales.",
+    "alt": "Dibujo ilustrativo de una sala con sofá, lámpara, mesa baja y un florero con una rama de buganvilla.",
+    "dia": [["16 h", "Entrada desde"], ["22 h", "Empieza el silencio"], ["8 h", "Termina el silencio"], ["12 h", "Salida hasta"]]
+  },
+  "avaliacoes": {
+    "titulo": "9,9 en limpieza, confort y atención",
+    "apoio": "Puntajes de Booking.com, con 371 opiniones. Consulta del 26/12/2026.",
+    "traducao": "Traducción nuestra",
+    "falas": [
+      { "texto": "Tudo simplesmente perfeito. Conforto, segurança. Ótimo para famílias.", "quem": "Huésped, diciembre de 2026, en Booking.com", "traduzido": "Todo simplemente perfecto. Confort, seguridad. Excelente para familias." },
+      { "texto": "Quarto amplo, banheiro amplo, tudo novinho, bem cuidado. Roupa de cama e toalhas de boa qualidade.", "quem": "Huésped, diciembre de 2026, en Booking.com", "traduzido": "Habitación amplia, baño amplio, todo nuevito, bien cuidado. Ropa de cama y toallas de buena calidad." },
+      { "texto": "Maravilhoso. Confortável, limpo, seguro , cozinha compartilhada com todos os utensílios necessários. Passamos dois dias agradáveis.", "quem": "Huésped, noviembre de 2026, en Booking.com", "traduzido": "Maravilloso. Cómodo, limpio, seguro, cocina compartida con todos los utensilios necesarios. Pasamos dos días agradables." }
+    ]
+  },
+  "reservar": {
+    "titulo": "De la consulta a la llave",
+    "passos": [
+      ["Ustedes mandan las fechas", "Elijan la suite y digan cuántas personas vienen."],
+      ["La conversación es con la casa", "Pregunten por disponibilidad, precio y condiciones."],
+      ["Todo arreglado", "Confirmen la reserva y la llegada antes de armar la valija."]
+    ]
+  },
+  "datas": {
+    "titulo": "Consultar fechas",
+    "texto": "Es una consulta, sin compromiso. La reserva solo vale después de la confirmación de la casa.",
+    "suite": "Suite",
+    "opcoes": { "suite": ["Suite", "matrimonial y cucheta"], "standard": ["Suite Standard", "matrimonial grande"] },
+    "chegada": "Llegada",
+    "saida": "Salida",
+    "adultos": "Adultos",
+    "criancas": "Niños",
+    "idade": "Edad del niño {n}",
+    "idadeEscolha": "Elijan",
+    "menosDeUm": "menos de 1 año",
+    "ano": "{n} año",
+    "anos": "{n} años",
+    "lotacao": { "suite": "La Suite recibe hasta 4 personas. Manden la consulta y pregunten a la casa cómo dividirse.", "standard": "La Suite Standard tiene una cama matrimonial grande. Pregunten a la casa si entran todos." },
+    "carro": "Vamos en auto",
+    "nota": "Mensaje (opcional)",
+    "botao": "Abrir la consulta en WhatsApp",
+    "ajuda": "Se abre directo en la conversación, con el texto listo. Ustedes lo leen y lo envían.",
+    "ligar": "Si prefieren, llamen:",
+    "aberto": "Consulta abierta en WhatsApp. Si no se abrió nada,",
+    "abertoLink": "toquen aquí.",
+    "erros": {
+      "chegada": "Falta la fecha de llegada.",
+      "passada": "La llegada tiene que ser de hoy en adelante.",
+      "saida": "Falta la fecha de salida.",
+      "ordem": "La salida va después de la llegada.",
+      "idades": "Falta la edad de un niño."
+    }
+  },
+  "mensagem": {
+    "inicio": "¡Hola! Vi el sitio de Bouganville y quiero consultar fechas.",
+    "suite": "Suite",
+    "chegada": "Llegada",
+    "saida": "Salida",
+    "adultos": "Adultos",
+    "criancas": "Niños",
+    "carro": "En auto",
+    "sim": "sí",
+    "nota": "Mensaje",
+    "fim": "¿Hay lugar? ¿Cuál es el valor y cómo reservamos?",
+    "e": "y",
+    "menosDeUm": "menos de 1 año",
+    "ano": "año",
+    "anos": "años",
+    "meses": null
+  },
+  "chegar": {
+    "titulo": "Rua 2850, número 762",
+    "texto": "Centro, Balneário Camboriú, SC. CEP 88330-365. La casa está a menos de 1 km de Praia Central.",
+    "rota": "Abrir la ruta",
+    "mapa": "Ver el mapa aquí",
+    "aviso": "El mapa de Google solo se carga cuando lo tocan.",
+    "mapaTitulo": "Mapa de Google con la ubicación de Bouganville Guest House BC",
+    "alt": "Dibujo ilustrativo de una casa de paredes color vino y ventanas blancas, con una buganvilla florida sobre la puerta."
+  },
+  "perguntas": {
+    "titulo": "Dudas de quien arma la valija",
+    "lista": [
+      ["¿Entra una familia de cuatro?", "En la Suite, sí: una cama matrimonial y una cucheta."],
+      ["¿Hay lugar para el auto?", "Hay estacionamiento privado en el lugar. Marquen en la consulta que vienen en auto y pregunten las condiciones."],
+      ["¿Puedo llevar a mi perro?", "No. La casa no acepta animales."],
+      ["¿Hace falta llevar ropa de cama?", "No. La ropa de cama y las toallas ya están en la suite."],
+      ["¿A qué hora puedo entrar?", "A partir de las 16 h. La salida es hasta las 12 h."]
+    ]
+  },
+  "rodape": {
+    "frase": "Um encanto a cada canto",
+    "endereco": ["Rua 2850, 762", "Centro, Balneário Camboriú, SC", "CEP 88330-365, Brasil"],
+    "privacidade": "Privacidad",
+    "demonstracao": "Página de demostración, todavía no publicada por Bouganville."
+  },
+  "privacidade": {
+    "rota": "privacidad/",
+    "title": "Privacidad | Bouganville Guest House BC",
+    "description": "Qué hace este sitio con los datos de la consulta de fechas y del mapa.",
+    "titulo": "Privacidad, sin letra chica",
+    "abertura": "Este sitio no instala cookies y no sigue a los visitantes.",
+    "blocos": [
+      ["Consulta de fechas", "Suite, fechas, personas, edades y mensaje se usan solo para armar el texto. Se abre en WhatsApp y solo sale si ustedes lo envían. El sitio no guarda nada. En WhatsApp valen las reglas de WhatsApp."],
+      ["Mapa e Instagram", "El mapa de Google aparece después de tocar Ver el mapa aquí. El enlace de Instagram abre el sitio de Instagram. Cada uno tiene sus propias reglas."],
+      ["Hablen con la casa", "Para borrar un mensaje o sacarse dudas, llamen al +55 47 99196-4551."]
+    ],
+    "voltar": "Volver a la página inicial"
+  },
+  "telefone": {
+    "meta": { "description": "Suites con aire acondicionado y baño privado en el centro de Balneário Camboriú, a menos de 1 km de Praia Central. Llamen a la casa." },
+    "cta": "Llamar a la casa",
+    "suites": { "botao": "Llamar a la casa" },
+    "reservar": { "passos": [["Ustedes llaman a la casa", "Digan las fechas y cuántas personas vienen."], ["La conversación es con la casa", "Pregunten por disponibilidad, precio y condiciones."], ["Todo arreglado", "Confirmen la reserva y la llegada antes de armar la valija."]] },
+    "datas": { "texto": "Llamen y consulten lugar, valor y condiciones." },
+    "perguntas": { "lista": [["¿Entra una familia de cuatro?", "En la Suite, sí: una cama matrimonial y una cucheta."], ["¿Hay lugar para el auto?", "Hay estacionamiento privado en el lugar. Digan en la llamada que vienen en auto y pregunten las condiciones."], ["¿Puedo llevar a mi perro?", "No. La casa no acepta animales."], ["¿Hace falta llevar ropa de cama?", "No. La ropa de cama y las toallas ya están en la suite."], ["¿A qué hora puedo entrar?", "A partir de las 16 h. La salida es hasta las 12 h."]] },
+    "privacidade": {
+      "description": "Qué hace este sitio cuando ustedes llaman a la casa o abren el mapa.",
+      "blocos": [
+        ["Llamada", "El botón abre el teléfono del aparato con el número de la casa. El sitio no registra la llamada y no guarda nada."],
+        ["Mapa e Instagram", "El mapa de Google aparece después de tocar Ver el mapa aquí. El enlace de Instagram abre el sitio de Instagram. Cada uno tiene sus propias reglas."],
+        ["Hablen con la casa", "Para sacarse dudas, llamen al +55 47 99196-4551."]
+      ]
+    }
+  }
+}
